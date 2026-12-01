@@ -2,13 +2,19 @@
 
 Pasd Putthapipat, PhD, combines data and AI leadership in industry with university teaching, academic administration, and applied research. His adjunct teaching portfolio spans statistical data science, business analytics and governance, big-data engineering, and e-payment.
 
-## Adjunct Teaching Portfolio
+## Academic Semester Courses
 
-[Browse public courses and teaching materials](../teaching/README.md).
+[Browse semester courses and public materials](../teaching/README.md#academic-semester-courses).
 
-- **Mahidol University | Adjunct Faculty Member | September 2026 - Present:** ICT program.
-- **Panyapiwat Institute of Management | Adjunct Faculty Member | 2021 - Present:** Data Analytics and Governance for Business Decision; Big Data Analytics for Consumer Behavior. Also served as Responsible Faculty Member, 2019-2020.
-- **King Mongkut's University of Technology North Bangkok | Adjunct Faculty Member | 2020 - Present:** Tools for Statistical Data Science; Statistical Analysis for Big Data, Department of Applied Statistics, Faculty of Applied Science.
+### Current Adjunct Appointments
+
+- **Mahidol University | Adjunct Faculty Member | September 2026 - Present:** ITCS355, [Machine Learning Operation and Deployment](https://github.com/pasdptt/public_teaching_mlaiops), Faculty of ICT.
+- **Panyapiwat Institute of Management | Adjunct Faculty Member | 2021 - Present:** IB5172704, Data Analytics and Governance for Business Decision; previously IB62709, Big Data Analytics for Business Decision. Also served as Responsible Faculty Member, 2019-2020.
+- **King Mongkut's University of Technology North Bangkok | Adjunct Faculty Member | 2020 - Present:** 040563107, [Tools for Statistical Data Science](https://github.com/pasdptt/public_teaching_tools4DS), and 040563105, [Statistical Analysis for Big Data](https://github.com/pasdptt/public_teaching_bdandspark), Department of Applied Statistics, Faculty of Applied Science.
+
+### Previously Taught Adjunct Courses
+
+- **Panyapiwat Institute of Management:** MI 62212, Big Data Analytics for Consumer Behavior, semester 1/2021.
 - **Thai-Nichi Institute of Technology:** Big Data Engineering, Digital Engineering International Program, semester 1/2020.
 - **Prince of Songkla University, Phuket Campus:** E-Payment, semester 1/2017.
 
@@ -26,11 +32,13 @@ Additional appointments covered engineering quality assurance, academic advising
 
 At Assumption University, taught algorithm design, computer programming, digital logic, embedded systems, microprocessor and interfacing laboratories, discrete mathematics, and cloud computing. At Florida International University, taught Electronic I and Integrated Circuits laboratories during the graduate assistantship and contributed to assessment coordination and curriculum development.
 
-## Research and Professional Speaking
+## Guest Speaking and Panel Discussions
+
+Guest-speaking organizations include KMITL, NIDA, and True Digital Academy. See the separate [speaking and panel directory](../teaching/README.md#guest-speaking-and-panel-discussions).
+
+## Research
 
 Co-authored a 2025 CLOSER paper on decentralized data strategies for virtual banking. Earlier publications cover cloud-based social media analytics, IoT and home automation, software-defined radio, and wireless sensor networks. See the [publication record](../career-data/publications.md).
-
-Guest-speaking organizations include KMITL, NIDA, and True Digital Academy.
 
 ## Education
 

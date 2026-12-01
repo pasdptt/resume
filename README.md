@@ -19,9 +19,11 @@ Current adjunct appointments include Mahidol University’s ICT program (Septemb
 | Executive Resume | [Download](resume/executive-resume.pdf) | [Download](resume/executive-resume.docx) | [Read](resume/executive-resume.md) |
 | Professional CV | [Download](cv/professional-cv.pdf) | [Download](cv/professional-cv.docx) | [Read](cv/professional-cv.md) |
 
-## Teaching
+## Teaching and Speaking
 
-[Teaching & Course Materials](teaching/README.md) — a central directory of public courses, materials in development, and shared notebooks.
+[Academic semester courses](teaching/README.md#academic-semester-courses) · [Guest speaking and panel discussions](teaching/README.md#guest-speaking-and-panel-discussions)
+
+The [teaching directory](teaching/README.md) brings together courses taught or offered within current adjunct appointments, public materials, development projects, and shared notebooks.
 
 ## Professional Profiles
 
@@ -42,4 +44,4 @@ Career facts are maintained in [career-data](career-data/README.md). The resume 
 
 This public repository contains selected professional information. Private review notes, confidential employer information, and personal documents do not belong in published updates.
 
-Updated September 23, 2026.
+Updated December 1, 2026.

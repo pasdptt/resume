@@ -25,7 +25,8 @@ The Mahidol University appointment comes from the user update on September 5, 20
 - Role: Adjunct Faculty Member.
 - Program: ICT, as supplied by the user.
 - Dates: September 2026 - Present.
-- Faculty / department, course titles, degree level, teaching format, and hours: Not provided. Do not infer these from the program name.
+- Public course metadata checked December 1, 2026: Faculty of ICT; ITCS355, Machine Learning Operation and Deployment. The public faculty specification names Dr. Pasd Putthapipat as one of two instructors and records semester 1, class level 4. Exact delivery dates and completion are not established by that metadata.
+- Materials: https://github.com/pasdptt/public_teaching_mlaiops. See [course-link evidence](course-links.md).
 - This appointment is concurrent with the corporate career break and the continuing KMUTNB and PIM adjunct appointments.
 
 ### Panyapiwat Institute of Management (PIM)
@@ -48,6 +49,7 @@ The Mahidol University appointment comes from the user update on September 5, 20
 - Dates: 2020 - Present; reconfirmed by the user on September 5, 2026.
 - Degree level / program: Not specified.
 - Main subject areas: Statistical data science and big-data analysis.
+- Public materials checked December 1, 2026: [Tools for Statistical Data Science](https://github.com/pasdptt/public_teaching_tools4DS) and [Statistical Analysis for Big Data](https://github.com/pasdptt/public_teaching_bdandspark). The Tools syllabus identifies B.Sc. Applied Statistics, semester 2 of year 3, and reports use of the revised schedule this term; this current course metadata does not establish historical degree levels or exact term dates for all appointments.
 - Teaching format and hours: Not recorded.
 
 ### Thai-Nichi Institute of Technology (TNI)

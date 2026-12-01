@@ -130,11 +130,13 @@ US ABET; Thailand TQF, TPQI, MUA, and ONESQA.
 
 ## Teaching and Professional Contribution
 
-### Current Adjunct Appointments
+### Academic Semester Courses and Current Appointments
 
 **Mahidol University**
 
 Adjunct Faculty Member | September 2026 - Present | ICT program
+
+- ITCS355, Machine Learning Operation and Deployment, Faculty of ICT. [Course materials](https://github.com/pasdptt/public_teaching_mlaiops).
 
 **Panyapiwat Institute of Management**
 
@@ -149,14 +151,14 @@ Adjunct Faculty Member | 2020 - Present
 
 Department of Applied Statistics, Faculty of Applied Science.
 
-- Teach 040563107, Tools for Statistical Data Science, and 040563105, Statistical Analysis for Big Data.
+- Teach 040563107, [Tools for Statistical Data Science](https://github.com/pasdptt/public_teaching_tools4DS), and 040563105, [Statistical Analysis for Big Data](https://github.com/pasdptt/public_teaching_bdandspark).
 
 ### Previous Adjunct Appointments
 
 - **Thai-Nichi Institute of Technology | Adjunct Faculty Member | Semester 1/2020:** Taught DGE-306, Big Data Engineering, Digital Engineering International Program.
 - **Prince of Songkla University Phuket Campus | Adjunct Faculty Member | Semester 1/2017:** Taught EB976-302, E-Payment.
 
-### Selected Guest Speaking
+### Guest Speaking and Panel Discussions
 
 Guest-speaking engagements at KMITL, NIDA, and True Digital Academy.
 

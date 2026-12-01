@@ -79,7 +79,7 @@ Acting Chairperson, Aeronautic Engineering | Feb 2016 - Sep 2016
 
 Adjunct Faculty Member at the following institutions:
 
-- **Mahidol University | Sep 2026 - Present:** ICT program.
+- **Mahidol University | Sep 2026 - Present:** Machine Learning Operation and Deployment, ICT program.
 - **Panyapiwat Institute of Management | 2021 - Present:** Business analytics and data governance.
 - **King Mongkut's University of Technology North Bangkok | 2020 - Present:** Statistical data science and big-data analysis.
 

@@ -1,15 +1,24 @@
 # Public Course Links
 
-Source: the owner's public GitHub repositories, read September 22, 2026. These links support the [teaching directory](../teaching/README.md). Repository activity and available materials do not by themselves confirm a current semester or teaching appointment.
+Source: the owner's public GitHub repositories, checked December 1, 2026, together with the appointment and course history in [teaching.md](teaching.md). These records support the [teaching and speaking directory](../teaching/README.md). Repository activity alone does not establish classroom delivery or completion.
 
-| Course or resource | Public source | Recorded status |
+## Academic Semester Courses
+
+| Course | Public source | Evidence and classification |
 | --- | --- | --- |
-| ITCS355 — Machine Learning Operation and Deployment | [Course index](https://github.com/pasdptt/public_teaching_mlaiops/blob/main/course/README.md) | Course index identifies Mahidol University, Faculty of ICT; includes session map, lab handouts, and project materials. |
-| 040563105 — Statistical Analysis for Big Data | [Course repository](https://github.com/pasdptt/public_teaching_bdandspark) | Course README includes overview, lessons, and project information. Institutional name follows the existing teaching record: King Mongkut's University of Technology North Bangkok. |
-| Cloud Computing: Principles and Practice | [Course repository](https://github.com/pasdptt/public_teaching_cloudengineering) | README reports blueprint complete, teaching materials and labs in progress. Syllabus states dates are not fixed. No institutional affiliation inferred. |
-| Python for Business Analytics and Applied Data Science with AI | [Course repository](https://github.com/pasdptt/DS_with_python) | README reports blueprint complete and pilot notebooks built; additional materials remain planned. No institutional affiliation inferred. |
-| Shared public notebooks | [Notebook collection](https://github.com/pasdptt/PasdPublicNB) | Supplementary resources, not a separate course. The big-data course explicitly links this collection and its Python review notebook. |
+| ITCS355 — Machine Learning Operation and Deployment | [Course repository](https://github.com/pasdptt/public_teaching_mlaiops) · [Faculty specification](https://github.com/pasdptt/public_teaching_mlaiops/blob/main/course/spec/course-specification.md) | Faculty of ICT, Mahidol University; specification names Dr. Pasd Putthapipat as one of two instructors and records semester 1, class level 4. Link to the updated root index for weekly materials. Exact delivery dates and completion are not established. |
+| 040563107 — Tools for Statistical Data Science | [Course repository](https://github.com/pasdptt/public_teaching_tools4DS) · [Syllabus](https://github.com/pasdptt/public_teaching_tools4DS/blob/main/course/syllabus.md) | Newly added public link. Syllabus names Dr. Pasd Putthapipat and B.Sc. Applied Statistics, KMUTNB; curriculum placement is semester 2, year 3. November 2026 updates say the revised schedule is used informally this term and materials are being rebuilt. This does not establish a complete set of revised modules. |
+| 040563105 — Statistical Analysis for Big Data | [Course repository](https://github.com/pasdptt/public_teaching_bdandspark) | Existing teaching record and course README support the course. Use the canonical university name, King Mongkut's University of Technology North Bangkok. Current-term dates and completion are not specified. |
+| IB5172704 — Data Analytics and Governance for Business Decision | [Teaching record](teaching.md#panyapiwat-institute-of-management-pim) | Continuing PIM appointment confirmed September 2026; no public course-material URL found. Preserve former code IB62709 and former title. |
 
-All listed repositories were public and unarchived when checked. Third-party forks are not presented as the owner's courses. No public course URL was found for PIM's Data Analytics and Governance for Business Decision or KMUTNB's Tools for Statistical Data Science; do not invent links or associate them with another repository without evidence.
+Historical semester courses at PIM, TNI, PSU Phuket, Assumption University, and FIU remain in [teaching.md](teaching.md); the directory links to those records without inventing material URLs.
 
-Maintain appointment history in [teaching.md](teaching.md). Update this record and the teaching directory together when course links or their status change.
+## Development and Shared Resources
+
+| Resource | Public source | Evidence and classification |
+| --- | --- | --- |
+| Cloud Computing: Principles and Practice | [Course repository](https://github.com/pasdptt/public_teaching_cloudengineering) · [Syllabus](https://github.com/pasdptt/public_teaching_cloudengineering/blob/main/course/syllabus.md) | Semester-course design. Syllabus still says dates are not fixed; no institutional affiliation is given. Public authoring progress reports materials beyond the blueprint, so the earlier blueprint-only description is obsolete. Do not infer classroom delivery from authored weeks or recent commits. |
+| Python for Business Analytics and Applied Data Science with AI | [Course repository](https://github.com/pasdptt/DS_with_python) | Professional short-course design: six instructional sessions plus presentations. Blueprint and pilot notebooks exist; further material and pilot timing remain pending. Not a verified academic semester course or delivered guest talk. |
+| Shared public notebooks | [Notebook collection](https://github.com/pasdptt/PasdPublicNB) | Supplementary resources, not a separate course. The big-data course links the collection and Python review notebook. |
+
+All linked repositories were public and unarchived when checked. Private instructor materials and third-party forks are excluded. Speaking and panel evidence belongs in [speaking.md](speaking.md), separately from semester teaching. This update changes only the resume repository's records and links, not the linked course materials.
