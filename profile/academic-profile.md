@@ -1,6 +1,6 @@
 # Academic and Teaching Profile
 
-Pasd Putthapipat, PhD, combines data and AI leadership in industry with university teaching, academic administration, and applied research. His adjunct teaching portfolio spans statistical data science, business analytics and governance, big-data engineering, and e-payment.
+Pasd Putthapipat, PhD, combines data and AI leadership in industry with university teaching, academic administration, and applied research. His adjunct teaching portfolio spans cloud computing, statistical data science, business analytics and governance, big-data engineering, and e-payment.
 
 ## Academic Semester Courses
 
@@ -8,9 +8,10 @@ Pasd Putthapipat, PhD, combines data and AI leadership in industry with universi
 
 ### Current Adjunct Appointments
 
+- **Assumption University | Adjunct Professor | November 2026 - Present:** [Cloud Computing](https://github.com/pasdptt/public_teaching_cloudengineering), Graduate School of Computer Science.
 - **Mahidol University | Adjunct Faculty Member | September 2026 - Present:** ITCS355, [Machine Learning Operation and Deployment](https://github.com/pasdptt/public_teaching_mlaiops), Faculty of ICT.
 - **Panyapiwat Institute of Management | Adjunct Faculty Member | 2021 - Present:** IB5172704, Data Analytics and Governance for Business Decision; previously IB62709, Big Data Analytics for Business Decision. Also served as Responsible Faculty Member, 2019-2020.
-- **King Mongkut's University of Technology North Bangkok | Adjunct Faculty Member | 2020 - Present:** 040563107, [Tools for Statistical Data Science](https://github.com/pasdptt/public_teaching_tools4DS), and 040563105, [Statistical Analysis for Big Data](https://github.com/pasdptt/public_teaching_bdandspark), Department of Applied Statistics, Faculty of Applied Science.
+- **King Mongkut's University of Technology North Bangkok | Adjunct Faculty Member | 2020 - Present:** Department of Applied Statistics, Faculty of Applied Science. Teach 040563105, [Statistical Analysis for Big Data](https://github.com/pasdptt/public_teaching_bdandspark) in Semester 1, and 040563107, [Tools for Statistical Data Science](https://github.com/pasdptt/public_teaching_tools4DS) in Semester 2.
 
 ### Previously Taught Adjunct Courses
 

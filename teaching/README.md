@@ -10,14 +10,32 @@ A directory of my academic courses, public teaching materials, and speaking enga
 
 ### Courses within Current Adjunct Appointments
 
-| Institution | Course | Focus | Public materials |
-| --- | --- | --- | --- |
-| Mahidol University, Faculty of ICT | **ITCS355 — Machine Learning Operation and Deployment** | Reproducible ML, deployment, monitoring, and operating LLM systems. | [Course, weekly materials, and labs](https://github.com/pasdptt/public_teaching_mlaiops) |
-| King Mongkut's University of Technology North Bangkok (KMUTNB) | **040563107 — Tools for Statistical Data Science** | Dimension reduction, feature extraction, network analysis, and reproducible Python workflows. | [Course and labs](https://github.com/pasdptt/public_teaching_tools4DS) |
-| KMUTNB | **040563105 — Statistical Analysis for Big Data** | Hadoop, Spark, statistical analysis, and machine learning at scale. | [Course and lessons](https://github.com/pasdptt/public_teaching_bdandspark) |
-| Panyapiwat Institute of Management (PIM) | **IB5172704 — Data Analytics and Governance for Business Decision**; previously IB62709, Big Data Analytics for Business Decision | Business analytics and data governance. | No public materials link listed. |
+**Assumption University — Graduate School of Computer Science**
 
-Course offerings vary by semester. The linked repositories contain the latest published materials; some modules remain under development.
+Adjunct Professor | November 2026 - Present
+
+- **Cloud Computing:** Cloud architecture and engineering with GCP. [Course materials — Cloud Computing: Principles and Practice](https://github.com/pasdptt/public_teaching_cloudengineering).
+
+**Mahidol University — Faculty of ICT**
+
+Adjunct Faculty Member | September 2026 - Present
+
+- **ITCS355 — Machine Learning Operation and Deployment:** Reproducible ML, deployment, monitoring, and operating LLM systems. [Course, weekly materials, and labs](https://github.com/pasdptt/public_teaching_mlaiops).
+
+**Panyapiwat Institute of Management (PIM)**
+
+Adjunct Faculty Member | 2021 - Present
+
+- **IB5172704 — Data Analytics and Governance for Business Decision:** Business analytics and data governance; previously IB62709, Big Data Analytics for Business Decision. No public materials link listed.
+
+**King Mongkut's University of Technology North Bangkok (KMUTNB)**
+
+Adjunct Faculty Member | 2020 - Present
+
+- **Semester 1 — 040563105, Statistical Analysis for Big Data:** Hadoop, Spark, statistical analysis, and machine learning at scale. [Course and lessons](https://github.com/pasdptt/public_teaching_bdandspark).
+- **Semester 2 — 040563107, Tools for Statistical Data Science:** Dimension reduction, feature extraction, network analysis, and reproducible Python workflows. [Course and labs](https://github.com/pasdptt/public_teaching_tools4DS).
+
+The KMUTNB semesters refer to the academic year. The linked repositories contain the latest published materials; some modules remain under development.
 
 ### Previously Taught Courses
 
@@ -47,7 +65,6 @@ Event details and public links will be added as they become available.
 
 | Course | Format and status | Public materials |
 | --- | --- | --- |
-| **Cloud Computing: Principles and Practice** | Semester course design covering cloud architecture and engineering with GCP. Materials are available; delivery dates and institution are not published in the syllabus. | [Course repository](https://github.com/pasdptt/public_teaching_cloudengineering) |
 | **Python for Business Analytics and Applied Data Science with AI** | Professional short-course design. Blueprint and pilot notebooks are available; delivery is not confirmed in the repository. | [Course repository](https://github.com/pasdptt/DS_with_python) |
 
 ## Shared Learning Resources

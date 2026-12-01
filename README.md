@@ -4,13 +4,13 @@
 
 Data and AI strategy · Enterprise platforms · Analytics products · Governance
 
-Data and AI executive with Acting Director of Data experience for a virtual banking initiative at Infinitas by Krungthai, founding-team and department-building experience at DataX, and leadership of 30+ data scientists at True Digital Group. University teaching in data science, business analytics, and governance complements this industry experience.
+Data and AI executive with Acting Director of Data experience for a virtual banking initiative at Infinitas by Krungthai, founding-team and department-building experience at DataX, and leadership of 30+ data scientists at True Digital Group. University teaching in cloud computing, data science, business analytics, and governance complements this industry experience.
 
 Career focus: **Chief Data Officer (CDO), Chief AI Officer (CAIO), Chief Data and AI Officer (CDAO), and senior Data & AI leadership.**
 
-Most recent appointment: Director of Data Innovation, Infinitas by Krungthai, December 2024 - July 2026. On a career break from corporate roles since August 2026.
+Most recent corporate appointment: Director of Data Innovation, Infinitas by Krungthai, December 2024 - July 2026. On a career break from corporate roles since August 2026.
 
-Current adjunct appointments include Mahidol University’s ICT program (September 2026 - Present), Panyapiwat Institute of Management (2021 - Present), and KMUTNB (2020 - Present).
+Current adjunct appointments include Assumption University’s Graduate School of Computer Science (Adjunct Professor, November 2026 - Present), Mahidol University’s ICT program (September 2026 - Present), Panyapiwat Institute of Management (2021 - Present), and KMUTNB (2020 - Present).
 
 ## Resume and CV
 

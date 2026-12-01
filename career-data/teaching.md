@@ -17,7 +17,19 @@ Sources: original repository README at commit `82b9752` and academic CV dated Au
 
 ## Adjunct faculty appointments
 
-The Mahidol University appointment comes from the user update on September 5, 2026. The academic CV page 5 groups the other institutions below under “Adjunct Faculty member.” Semester notation is preserved verbatim; “1/2020” means the source's term label and must not be rewritten as January 2020. Degree levels and teaching hours are not stated. Appointment type is adjunct faculty, not a full-time industry role.
+The current Assumption University appointment comes from user confirmation on December 1, 2026, and the Mahidol University appointment from the September 5, 2026 update. The academic CV page 5 groups PIM, KMUTNB, TNI, and PSU below under “Adjunct Faculty member.” Semester notation is preserved verbatim; “1/2020” means the source's term label and must not be rewritten as January 2020. Degree levels and teaching hours are not stated. Appointment type is adjunct faculty, not a full-time industry role.
+
+### Assumption University — Graduate School of Computer Science
+
+- Source: User confirmation on December 1, 2026.
+- Role: Adjunct Professor.
+- Faculty / school: Graduate School of Computer Science.
+- Dates: November 2026 - Present.
+- Course: Cloud Computing.
+- Main subject area: Cloud computing; public materials titled Cloud Computing: Principles and Practice.
+- Materials: https://github.com/pasdptt/public_teaching_cloudengineering.
+- Course code, specific degree program, semester number, teaching format, and hours: Not provided.
+- This current appointment is separate from the June 2006 - April 2018 engineering appointment. User confirmation establishes current teaching despite the public syllabus not naming an institution or fixed delivery dates.
 
 ### Mahidol University
 
@@ -45,7 +57,7 @@ The Mahidol University appointment comes from the user update on September 5, 20
 - Faculty: Faculty of Applied Science.
 - Department: Applied Statistics.
 - Role: Adjunct Faculty Member.
-- Courses: 040563107, Tools for Statistical Data Science; 040563105, Statistical Analysis for Big Data.
+- Courses: 040563105, Statistical Analysis for Big Data — Semester 1; 040563107, Tools for Statistical Data Science — Semester 2 of the academic year. Both courses are at KMUTNB; semester allocation confirmed by the user on December 1, 2026.
 - Dates: 2020 - Present; reconfirmed by the user on September 5, 2026.
 - Degree level / program: Not specified.
 - Main subject areas: Statistical data science and big-data analysis.

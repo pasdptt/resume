@@ -77,11 +77,13 @@ Acting Chairperson, Aeronautic Engineering | Feb 2016 - Sep 2016
 
 ## Current Academic Appointments
 
+**Assumption University | Adjunct Professor | Nov 2026 - Present:** Cloud Computing, Graduate School of Computer Science.
+
 Adjunct Faculty Member at the following institutions:
 
 - **Mahidol University | Sep 2026 - Present:** Machine Learning Operation and Deployment, ICT program.
 - **Panyapiwat Institute of Management | 2021 - Present:** Business analytics and data governance.
-- **King Mongkut's University of Technology North Bangkok | 2020 - Present:** Statistical data science and big-data analysis.
+- **King Mongkut's University of Technology North Bangkok | 2020 - Present:** Statistical Analysis for Big Data (Semester 1); Tools for Statistical Data Science (Semester 2).
 
 ## Education
 

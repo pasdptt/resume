@@ -132,26 +132,24 @@ US ABET; Thailand TQF, TPQI, MUA, and ONESQA.
 
 ### Academic Semester Courses and Current Appointments
 
-**Mahidol University**
+**Assumption University** | Adjunct Professor | November 2026 - Present
 
-Adjunct Faculty Member | September 2026 - Present | ICT program
+- Teach [Cloud Computing](https://github.com/pasdptt/public_teaching_cloudengineering), Graduate School of Computer Science.
+
+**Mahidol University** | Adjunct Faculty Member | September 2026 - Present | ICT program
 
 - ITCS355, Machine Learning Operation and Deployment, Faculty of ICT. [Course materials](https://github.com/pasdptt/public_teaching_mlaiops).
 
-**Panyapiwat Institute of Management**
-
-Adjunct Faculty Member | 2021 - Present
+**Panyapiwat Institute of Management** | Adjunct Faculty Member | 2021 - Present
 
 - Teach IB5172704, Data Analytics and Governance for Business Decision; previously IB62709, Big Data Analytics for Business Decision.
 - Taught MI 62212, Big Data Analytics for Consumer Behavior, semester 1/2021; served as Responsible Faculty Member, 2019-2020.
 
-**King Mongkut's University of Technology North Bangkok**
-
-Adjunct Faculty Member | 2020 - Present
+**King Mongkut's University of Technology North Bangkok** | Adjunct Faculty Member | 2020 - Present
 
 Department of Applied Statistics, Faculty of Applied Science.
 
-- Teach 040563107, [Tools for Statistical Data Science](https://github.com/pasdptt/public_teaching_tools4DS), and 040563105, [Statistical Analysis for Big Data](https://github.com/pasdptt/public_teaching_bdandspark).
+- Teach 040563105, [Statistical Analysis for Big Data](https://github.com/pasdptt/public_teaching_bdandspark) in Semester 1, and 040563107, [Tools for Statistical Data Science](https://github.com/pasdptt/public_teaching_tools4DS) in Semester 2.
 
 ### Previous Adjunct Appointments
 
