@@ -158,7 +158,8 @@ Department of Applied Statistics, Faculty of Applied Science.
 
 ### Guest Speaking and Panel Discussions
 
-Guest-speaking engagements at KMITL, NIDA, and True Digital Academy.
+- **Thammasat University | November 2026:** Taught a module in a lifelong learning program. [Teaching material: Data Value Frontier](https://claude.ai/artifact/D2BcC1t9NgSc8ZXCpEJynP#slide-3dd33bdac6c2).
+- Guest-speaking engagements at KMITL, NIDA, and True Digital Academy.
 
 ## Education
 

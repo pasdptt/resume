@@ -35,7 +35,10 @@ At Assumption University, taught algorithm design, computer programming, digital
 
 ## Guest Speaking and Panel Discussions
 
-Guest-speaking organizations include KMITL, NIDA, and True Digital Academy. See the separate [speaking and panel directory](../teaching/README.md#guest-speaking-and-panel-discussions).
+- **Thammasat University | November 2026:** Taught a module in a lifelong learning program. [Teaching material: Data Value Frontier](https://claude.ai/artifact/D2BcC1t9NgSc8ZXCpEJynP#slide-3dd33bdac6c2).
+- **Other guest-speaking organizations:** KMITL, NIDA, and True Digital Academy.
+
+See the separate [speaking and panel directory](../teaching/README.md#guest-speaking-and-panel-discussions).
 
 ## Research
 

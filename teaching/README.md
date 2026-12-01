@@ -51,7 +51,9 @@ The KMUTNB semesters refer to the academic year. The linked repositories contain
 
 ### Guest Speaking
 
-Selected guest-speaking organizations:
+- **Thammasat University — Lifelong Learning Program | November 2026:** Taught one module. [Teaching material: Data Value Frontier](https://claude.ai/artifact/D2BcC1t9NgSc8ZXCpEJynP#slide-3dd33bdac6c2).
+
+Other guest-speaking organizations:
 
 - KMITL.
 - NIDA.
